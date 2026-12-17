@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fontes em CSS</title>
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bangers&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
         body {
-            font-family: Arial, Helvetica, sans-serif; /* Vai colocar a primeira que encontrar 'Safe combinations'*/
+            font-family: 'Work Sans'; /* Vai colocar a primeira que encontrar 'Safe combinations'*/
 
             /*
             Medidas Absolutas
@@ -16,10 +17,29 @@
             em, ex, rem, vw, vh, %
             */
 
-            font-size: 1em;
-            /*Geralmente o tamanho normal da letra é 16px
+             /* font-size: 1em;
+            font-weight: normal;
+            font-style: normal;
+            text-decoration: underline;
+           lighter normal bold bolder
+            weight(peso) widht(largura) height(altura)
+            Geralmente o tamanho normal da letra é 16px
             Geralmente são recomendados para tamanho de fonte o px e o em
             16px equivale a 1em, 2em a 32px e assim por diante*/
+        }
+
+        h1 {
+            /*font-family: 'Work Sans';
+            font-weight: bolder;
+            font-size: 3em;
+            font-style: italic;
+            shorthand
+            -font-style -> font-weight -> font-size -> font-family*/
+            font: italic bolder 3em 'Work Sans';
+        }
+
+        h2 {
+            font: bold 2em 'Work Sans';
         }
 
       
